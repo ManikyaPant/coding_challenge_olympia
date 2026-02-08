@@ -103,8 +103,6 @@ No other changes required.
 ------------------------------------------------------------
 
 ## Design Principles
-
-- Separation of Concerns
 - Encapsulation
 - Open / Closed Principle
 - Dependency Inversion
